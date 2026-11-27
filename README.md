@@ -1,16 +1,15 @@
-## Hi there 👋
+# 💫 About Me:
+# 👋 Hi, I'm Suyash Sakpal<br><br>🎓 **AI & ML Engineer | Software Developer | PGCP-AC Student @ CDAC**<br><br>I'm a Computer Engineering graduate in **Artificial Intelligence & Machine Learning** and currently pursuing **PGCP in Advanced Computing (DAC) at CDAC**. I'm passionate about software development, problem-solving, backend technologies, and building practical applications that solve real-world problems.<br><br>💻 I enjoy exploring new technologies, strengthening my programming fundamentals, and continuously improving my development skills through projects and hands-on learning.<br><br>### 🚀 About Me<br>- 🎓 Background in Artificial Intelligence & Machine Learning<br>- 💡 Currently pursuing PGCP in Advanced Computing at CDAC<br>- 💻 Interested in Software Development, Backend Development & AI<br>- 🌱 Currently learning Java, C++, Web Technologies, SQL, Hibernate & Spring<br>- 🔨 Building projects and improving my problem-solving skills<br>- 🎯 Goal: Become a skilled software engineer and build impactful technology<br><br>### 🛠️ Tech Stack<br><br>**Languages:**  <br>`C` `C++` `Java` `Python` `JavaScript` `SQL`<br><br>**Web Technologies:**  <br>`HTML` `CSS` `React` `Servlets` `JSP`<br><br>**Frameworks & Technologies:**  <br>`Hibernate` `Spring` `Flask` `Node.js`<br><br>**Databases:**  <br>`MySQL` `PostgreSQL`<br><br>**Tools:**  <br>`Git` `GitHub` `VS Code` `IntelliJ IDEA` `Docker`<br><br>### 📌 Featured Projects<br>- 🤖 **FocusGuard AI** – AI-powered digital distraction intelligence and productivity platform<br>- 🛡️ **Cyber Guard Pro** – Cyber threat analysis project<br>- 📚 **Book AI** – PDF summarization and question-answering application<br><br>### 📫 Connect With Me<br>- 💼 LinkedIn: [Add your LinkedIn URL](https://linkedin.com/)<br>- 📧 Email: Add your email<br>- 🐙 GitHub: [@your-username](https://github.com/your-username)<br><br>---<br><br>⭐ *Always learning, building, and growing as a developer.*<br>
 
-<!--
-**suyash-sakpal/suyash-sakpal** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+# 💻 Tech Stack:
+![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) ![Angular.js](https://img.shields.io/badge/angular.js-%23E23237.svg?style=for-the-badge&logo=angularjs&logoColor=white) ![Apache Maven](https://img.shields.io/badge/Apache%20Maven-C71A36?style=for-the-badge&logo=Apache%20Maven&logoColor=white) ![Apache Tomcat](https://img.shields.io/badge/apache%20tomcat-%23F8DC75.svg?style=for-the-badge&logo=apache-tomcat&logoColor=black) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=suyash-sakpal&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
+![](https://streak-stats.demolab.com/?user=suyash-sakpal&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=suyash-sakpal&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+[![](https://komarev.com/ghpvc/?username=suyash-sakpal&icon=0&color=0)](https://visitcount.itsvg.in)
+
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
